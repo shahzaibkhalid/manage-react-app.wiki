@@ -4,4 +4,4 @@ Some notes
 
 # Heading 2
 
-Some notes
+Some notes [[Link Text|Play]]
